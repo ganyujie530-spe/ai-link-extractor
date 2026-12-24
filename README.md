@@ -1,6 +1,6 @@
 # AI 链接提取 / AI Link Extractor
 
-把 **ChatGPT、Gemini、Claude、Grok、DeepSeek、Kimi 的公开分享链接**导出成 Markdown。
+把 **ChatGPT、Gemini、Claude、Grok、DeepSeek、Kimi、豆包、千问的公开分享链接**导出成 Markdown。
 
 这个仓库**只放打包好的安装包**（Windows 的 `.exe` 和安卓的 `.apk`），不含源代码。
 拿来直接用就行。
@@ -30,6 +30,9 @@
 - `claude.ai/share/…`
 - `grok.com/share/…`
 - `chat.deepseek.com/share/…`
+- `kimi.com/share/…`
+- `doubao.com/thread/…`（国际版 `dola.com/thread/…`）
+- `qianwen.com/share/chat/…`（国际版 `chat.qwen.ai/s/…`；国内版的链接过一段时间会失效，分享后早点提取）
 
 导出的是**公开分享**的对话；私有、需要登录的链接取不到。
 
