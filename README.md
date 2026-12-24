@@ -1,6 +1,6 @@
 # AI 链接提取 / AI Link Extractor
 
-把 **ChatGPT、Gemini、Claude、Grok、DeepSeek 的公开分享链接**导出成 Markdown。
+把 **ChatGPT、Gemini、Claude、Grok、DeepSeek、Kimi 的公开分享链接**导出成 Markdown。
 
 这个仓库**只放打包好的安装包**（Windows 的 `.exe` 和安卓的 `.apk`），不含源代码。
 拿来直接用就行。
